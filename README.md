@@ -1,15 +1,6 @@
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=190&section=header&text=Raza%20Abbas%20Shah&fontSize=42&fontColor=F3F4F6&fontAlignY=36&desc=%24whoami%20%3A%20!root&descSize=18&descAlignY=60"
-  width="100%"
-  alt="Raza Abbas Shah — $whoami : !root"
-/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=A9B1BA&center=true&vCenter=true&width=600&lines=Cybersecurity+%40+NCSA;Binary+Exploitation+%26+Reverse+Engineering;Offensive+Security+%26+CTF+Player;Web+Application+%26+Cloud+Security;Linux+Internals+%26+Memory+Safety"
-  alt="Typing SVG"
-/>
+<img src="./assets/banner.svg" width="100%" alt="AceOfHearts" />
 
 </div>
 
@@ -112,12 +103,6 @@ Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeO
 <img
   src="https://komarev.com/ghpvc/?username=AceOfH34rts&color=A9B1BA&style=flat-square&label=Profile+Views"
   alt="Profile Views"
-/>
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=110&section=footer"
-  width="100%"
-  alt="Footer Banner"
 />
 
 </div>

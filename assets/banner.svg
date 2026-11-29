@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190">
+  <defs>
+    <linearGradient id="obsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090d"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="spotlight" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e5e7eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Solid obsidian card matching avatar & skill icons -->
+  <rect x="1" y="1" width="898" height="188" rx="14" fill="url(#obsidian)" stroke="#21262d" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="186" rx="13" fill="url(#dots)"/>
+  <rect x="2" y="2" width="896" height="186" rx="13" fill="url(#spotlight)"/>
+
+  <!-- Subtle architectural corner & horizon accents -->
+  <line x1="140" y1="36" x2="760" y2="36" stroke="url(#hairline)" stroke-width="1"/>
+  <line x1="140" y1="154" x2="760" y2="154" stroke="url(#hairline)" stroke-width="1"/>
+
+  <path d="M 28 44 L 28 28 L 44 28" fill="none" stroke="#484f58" stroke-width="1.4"/>
+  <path d="M 872 44 L 872 28 L 856 28" fill="none" stroke="#484f58" stroke-width="1.4"/>
+  <path d="M 28 146 L 28 162 L 44 162" fill="none" stroke="#484f58" stroke-width="1.4"/>
+  <path d="M 872 146 L 872 162 L 856 162" fill="none" stroke="#484f58" stroke-width="1.4"/>
+
+  <!-- Centered crisp typography: ONLY AceOfHearts -->
+  <text
+    x="450"
+    y="107"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+    font-size="44"
+    font-weight="800"
+    letter-spacing="2.5"
+    fill="#f8fafc"
+  >AceOfHearts</text>
+</svg>
