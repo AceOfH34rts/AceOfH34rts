@@ -7,7 +7,7 @@
 />
 
 <img
-  src="./assets/subtitle.svg"
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=A9B1BA&center=true&vCenter=true&repeat=true&width=560&lines=AceOfHearts"
   alt="AceOfHearts"
 />
 
