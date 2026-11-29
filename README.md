@@ -3,8 +3,7 @@
 Cybersecurity student focused on **binary program analysis (`pwn`)**, **reverse engineering**, **allocator internals**, and **Linux systems security**.
 
 ```text
-$ whoami
-raza :: ctf pwn player & low-level systems student
+$whoami : r4za
 arch   : x86-64 / Linux ELF
 focus  : memory safety, ptmalloc2 internals, dynamic linking, ptrace & seccomp-bpf
 ```
