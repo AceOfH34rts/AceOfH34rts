@@ -1,10 +1,10 @@
 ```text
-$whoami : /root
+$whoami : !root
 ```
 
-security student playing CTFs — mostly **pwn**, **rev**, and Linux internals.
+Cybersecurity' NCSA | BinaryExploitations | WebAppSec | CloudSec.
 
-#### projects
+#### Projects
 
 - **[utrace](https://github.com/AceOfH34rts/utrace)** — minimal x86-64 `ptrace` crash dump, stack telescope & syscall tracer (`C`)
 - **[heaplens](https://github.com/AceOfH34rts/heaplens)** — toy `ptmalloc2` allocator & `Safe-Linking` visualizer (`C`)
