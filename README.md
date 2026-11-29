@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm a **Cybersecurity student at NCSA** focused on offensive security, low-level program analysis, and developing practical capabilities through hands-on labs, CTFs, and custom security research tooling.
+I'm a **Cybersecurity student at AirUniversity (NCSA)** focused on offensive security, low-level program analysis, and developing practical capabilities through hands-on labs, CTFs, and custom security research tooling.
 
 My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, Web Application Security, Cloud Security**.
 
