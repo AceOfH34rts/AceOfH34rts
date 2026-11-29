@@ -29,7 +29,7 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
   <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" /></a>&nbsp;
   <a href="https://discord.com/users/1430608661935427627"><img src="https://go-skill-icons.vercel.app/api/icons?i=discord&theme=dark" height="48" alt="Discord" /></a>&nbsp;
   <a href="https://app.hackthebox.com/users/3709818"><img src="https://go-skill-icons.vercel.app/api/icons?i=hackthebox&theme=dark" height="48" alt="Hack The Box" /></a>&nbsp;
-  <a href="mailto:razaabbas10th@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=razaabbas10th@gmail.com" title="razaabbas10th@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark" height="48" alt="razaabbas10th@gmail.com" /></a>&nbsp;
   <a href="https://github.com/AceOfH34rts"><img src="https://go-skill-icons.vercel.app/api/icons?i=github&theme=dark" height="48" alt="GitHub" /></a>&nbsp;
 </p>
 
@@ -65,7 +65,6 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 | **[utrace](https://github.com/AceOfH34rts/utrace)** | `C` | Standalone x86-64 `ptrace` crash analyzer, `/proc/<pid>/maps` VMA resolver, De Bruijn solver & syscall profiler | [![CI](https://github.com/AceOfH34rts/utrace/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/utrace/actions/workflows/ci.yml) |
 | **[heaplens](https://github.com/AceOfH34rts/heaplens)** | `C` | `ptmalloc2`-modeled dynamic allocator implementing `tcache`, `glibc >= 2.32` Safe-Linking (`PROTECT_PTR`), coalescing & JSON/ASCII state inspection | [![CI](https://github.com/AceOfH34rts/heaplens/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/heaplens/actions/workflows/ci.yml) |
 | **[elfscout](https://github.com/AceOfH34rts/elfscout)** | `Python` | Zero-dependency static ELF32/ELF64 hardening auditor, machine-code Intel CET `ENDBR64` prologue verifier & OASIS SARIF 2.1.0 engine | [![CI](https://github.com/AceOfH34rts/elfscout/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/elfscout/actions/workflows/ci.yml) |
-| **[binary-security-labs](https://github.com/AceOfH34rts/binary-security-labs)** | `C` | Self-verifying x86-64 Linux runtime suite covering System V ABI, `RELRO` page splitting, live `glibc` heap introspection, `auxv`/`vDSO` & `seccomp-BPF` | [![CI](https://github.com/AceOfH34rts/binary-security-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/binary-security-labs/actions/workflows/ci.yml) |
 
 Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeOverFlow) · [LeftOvers](https://github.com/AceOfH34rts/Pwns/tree/main/LeftOvers) · [StringsGoDeep](https://github.com/AceOfH34rts/Pwns/tree/main/StringsGoDeep)
 
