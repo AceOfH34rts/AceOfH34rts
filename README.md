@@ -1,9 +1,9 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=190&section=header&text=%24whoami%20%3A%20!root&fontSize=42&fontColor=F3F4F6&fontAlignY=36"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=190&section=header&text=Raza%20Abbas%20Shah&fontSize=42&fontColor=F3F4F6&fontAlignY=36&desc=%24whoami%20%3A%20!root&descSize=18&descAlignY=60"
   width="100%"
-  alt="$whoami : !root"
+  alt="Raza Abbas Shah — $whoami : !root"
 />
 
 <img
