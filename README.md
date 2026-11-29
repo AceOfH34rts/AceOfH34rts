@@ -19,7 +19,7 @@
 
 I'm a **Cybersecurity student at NCSA** focused on offensive security, low-level program analysis, and developing practical capabilities through hands-on labs, CTFs, and custom security research tooling.
 
-My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, Web Application Security, Cloud Security, and Linux Internals**. I enjoy understanding vulnerabilities at both the memory/allocator layer and modern application architecture rather than relying solely on automated tools.
+My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, Web Application Security, Cloud Security**.
 
 ---
 
