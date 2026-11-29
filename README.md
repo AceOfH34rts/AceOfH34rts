@@ -61,7 +61,6 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 
 | Project | Stack | Summary | Build |
 | :--- | :---: | :--- | :---: |
-| **[Pwns](https://github.com/AceOfH34rts/Pwns)** | `C / C++` | Three local pwn labs in one repo: stack overflow, heap use-after-free / tcache poisoning, and format string write primitive | [![CI](https://github.com/AceOfH34rts/Pwns/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/Pwns/actions/workflows/ci.yml) |
 
 Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeOverFlow) · [LeftOvers](https://github.com/AceOfH34rts/Pwns/tree/main/LeftOvers) · [StringsGoDeep](https://github.com/AceOfH34rts/Pwns/tree/main/StringsGoDeep)
 
