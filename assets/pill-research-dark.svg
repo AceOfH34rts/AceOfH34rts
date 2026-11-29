@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 32" width="198" height="32">
-  <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-  </style>
-  <rect x="1" y="1" width="196" height="30" rx="7" fill="#0d131d" stroke="#263449" stroke-width="1.2"/>
-  <circle cx="15" cy="16" r="4" fill="#22c55e"/>
-  <text x="26" y="20" class="mono" font-size="11.5" font-weight="700" fill="#22c55e">BLOG</text>
-  <text x="61.6" y="20" class="mono" font-size="11.5" font-weight="600" fill="#e2e8f0">Research &amp; Writeups</text>
-</svg>

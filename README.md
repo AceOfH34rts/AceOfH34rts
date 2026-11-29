@@ -1,36 +1,24 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Raza Abbas Shah (!root) — Cybersecurity @ NCSA" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</p>
+```text
+$whoami : !root
+```
 
-<p align="center">
-  <a href="https://app.hackthebox.com/users/3709818"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-htb-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-htb-light.svg" /><img alt="Hack The Box" src="./assets/pill-htb-dark.svg" height="30" /></picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/pill-linkedin-dark.svg" height="30" /></picture></a>&nbsp;
-  <a href="https://thewaikingdead.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-research-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-research-light.svg" /><img alt="Research and Writeups" src="./assets/pill-research-dark.svg" height="30" /></picture></a>&nbsp;
-  <a href="mailto:razaabbas10th@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-mail-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-mail-light.svg" /><img alt="Email razaabbas10th@gmail.com" src="./assets/pill-mail-dark.svg" height="30" /></picture></a>
-</p>
+**Cybersecurity @ NCSA** · Binary Exploitation · Web Application Security · Cloud Security
+
+---
 
 ### Projects & Tooling
 
-<p align="center">
-  <a href="https://github.com/AceOfH34rts/utrace"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-utrace-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-utrace-light.svg" /><img alt="utrace" src="./assets/card-utrace-dark.svg" width="49%" /></picture></a>
-  <a href="https://github.com/AceOfH34rts/heaplens"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-heaplens-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-heaplens-light.svg" /><img alt="heaplens" src="./assets/card-heaplens-dark.svg" width="49%" /></picture></a>
-</p>
+| Project | Stack | Summary | Build |
+| :--- | :---: | :--- | :---: |
+| **[utrace](https://github.com/AceOfH34rts/utrace)** | `C` | Standalone x86-64 `ptrace` crash analyzer, `/proc/<pid>/maps` VMA resolver, De Bruijn solver & syscall profiler | [![CI](https://github.com/AceOfH34rts/utrace/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/utrace/actions/workflows/ci.yml) |
+| **[heaplens](https://github.com/AceOfH34rts/heaplens)** | `C` | `ptmalloc2`-modeled dynamic allocator implementing `tcache`, `glibc >= 2.32` Safe-Linking (`PROTECT_PTR`), coalescing & JSON/ASCII state inspection | [![CI](https://github.com/AceOfH34rts/heaplens/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/heaplens/actions/workflows/ci.yml) |
+| **[elfscout](https://github.com/AceOfH34rts/elfscout)** | `Python` | Zero-dependency static ELF32/ELF64 hardening auditor, machine-code Intel CET `ENDBR64` prologue verifier & OASIS SARIF 2.1.0 engine | [![CI](https://github.com/AceOfH34rts/elfscout/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/elfscout/actions/workflows/ci.yml) |
+| **[binary-security-labs](https://github.com/AceOfH34rts/binary-security-labs)** | `C` | Self-verifying x86-64 Linux runtime suite covering System V ABI, `RELRO` page splitting, live `glibc` heap introspection, `auxv`/`vDSO` & `seccomp-BPF` | [![CI](https://github.com/AceOfH34rts/binary-security-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/AceOfH34rts/binary-security-labs/actions/workflows/ci.yml) |
 
-<p align="center">
-  <a href="https://github.com/AceOfH34rts/elfscout"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-elfscout-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-elfscout-light.svg" /><img alt="elfscout" src="./assets/card-elfscout-dark.svg" width="49%" /></picture></a>
-  <a href="https://github.com/AceOfH34rts/binary-security-labs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-binary-security-labs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-binary-security-labs-light.svg" /><img alt="binary-security-labs" src="./assets/card-binary-security-labs-dark.svg" width="49%" /></picture></a>
-</p>
+---
 
-### Arsenal
+### Technical Environment
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/arsenal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/arsenal-light.svg" />
-    <img alt="Languages and Toolchain" src="./assets/arsenal-dark.svg" width="100%" />
-  </picture>
-</p>
+`C / C++` · `Python` · `x86-64 Assembly` · `GDB / pwndbg` · `Ghidra` · `pwntools` · `Linux` · `Docker`
+
+[Hack The Box](https://app.hackthebox.com/users/3709818) · [LinkedIn](https://www.linkedin.com/in/raza-abbas-shah-456717386) · [razaabbas10th@gmail.com](mailto:razaabbas10th@gmail.com)
