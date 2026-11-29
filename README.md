@@ -6,7 +6,7 @@ $whoami : !root
 
 ---
 
-### Selected Engineering Projects
+### Projects & Tooling
 
 | Project | Stack | Summary | Build |
 | :--- | :---: | :--- | :---: |
