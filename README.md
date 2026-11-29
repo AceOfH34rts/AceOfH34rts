@@ -1,5 +1,5 @@
 ```text
-$whoami : r4za
+$whoami : /root
 ```
 
 security student playing CTFs — mostly **pwn**, **rev**, and Linux internals.
