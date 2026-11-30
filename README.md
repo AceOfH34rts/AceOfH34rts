@@ -6,16 +6,9 @@
   alt="Raza Abbas Shah — $whoami : !root"
 />
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=A9B1BA&center=true&vCenter=true&repeat=true&width=560&lines=AceOfHearts"
-  alt="AceOfHearts"
-/>
-
 </div>
 
 ---
-
-<h2 align="center"> 👋 Hi, I'm <b>Raza Abbas Shah</b> (<a href="https://github.com/AceOfH34rts">AceOfH34rts</a>) </h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/c%2B%2B-00599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
