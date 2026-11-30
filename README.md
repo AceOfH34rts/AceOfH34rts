@@ -15,45 +15,48 @@
 
 ---
 
+<h2 align="center"> 👋 Hi, I'm <b>Raza Abbas Shah</b> (<a href="https://github.com/AceOfH34rts">AceOfH34rts</a>) </h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/c%2B%2B-00599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/python-14354C.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/assembly-25344C.svg?style=for-the-badge" alt="Assembly" />
+  <img src="https://img.shields.io/badge/bash-4EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/go-00ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/wireshark-16770F.svg?style=for-the-badge" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/aws-232F3E.svg?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+</p>
+
+<p align="center"> In Security · Pwn | Reverse Engineering | Web | Cloud </p>
+
+<ul>
+  <li><b>👨🏻‍💻 GitHub: </b> <a href="https://github.com/AceOfH34rts" target="_blank">AceOfH34rts</a></li>
+  <li><b>📈 LinkedIn: </b> <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386" target="_blank">raza-abbas-shah-456717386</a></li>
+  <li><b>🚀 Discord: </b> <a href="https://discord.com/users/1430608661935427627" target="_blank">1430608661935427627</a></li>
+  <li><b>💬 Hack The Box: </b> <a href="https://app.hackthebox.com/users/3709818" target="_blank">3709818</a></li>
+  <li><b>📩 Email: </b> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=razaabbas10th@gmail.com" target="_blank">razaabbas10th@gmail.com</a></li>
+</ul>
+
+```javascript
+(()=>{
+  console.log(
+    "Oops, you are once again pwned!"
+  );
+})();
+```
+
+---
+
 ## About Me
 
 I'm a **Cybersecurity student at AirUniversity (NCSA)** focused on offensive security, low-level program analysis, and developing practical capabilities through hands-on labs, CTFs, and custom security research tooling.
 
 My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, Web Application Security, Cloud Security**.
-
----
-
-## Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://discord.com/users/1430608661935427627"><img src="https://go-skill-icons.vercel.app/api/icons?i=discord&theme=dark" height="48" alt="Discord" /></a>&nbsp;
-  <a href="https://app.hackthebox.com/users/3709818"><img src="https://go-skill-icons.vercel.app/api/icons?i=hackthebox&theme=dark" height="48" alt="Hack The Box" /></a>&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=razaabbas10th@gmail.com" title="razaabbas10th@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark" height="48" alt="razaabbas10th@gmail.com" /></a>&nbsp;
-  <a href="https://github.com/AceOfH34rts"><img src="https://go-skill-icons.vercel.app/api/icons?i=github&theme=dark" height="48" alt="GitHub" /></a>&nbsp;
-</p>
-
----
-
-## Languages
-
-<p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,python,assembly,bash,go,js,html&theme=dark&perline=8"
-    alt="Programming Languages"
-  />
-</p>
-
----
-
-## Tools & Technologies
-
-<p align="left">
-  <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=linux,kali,docker,git,github,burpsuite,wireshark,aws&theme=dark&perline=8"
-    alt="Tools and Technologies"
-  />
-</p>
 
 ---
 
@@ -81,17 +84,9 @@ Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeO
 
 ---
 
-## GitHub Stats
+## Contribution Snake
 
 <div align="center">
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com?user=AceOfH34rts&theme=github-dark-blue&hide_border=true&background=0D1117&ring=A9B1BA&fire=A9B1BA&currStreakLabel=A9B1BA&sideLabels=8b949e&dates=8b949e"
-  width="60%"
-  alt="GitHub Streak"
-/>
-
-<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AceOfH34rts/AceOfH34rts/output/github-snake-dark.svg" />
