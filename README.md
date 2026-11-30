@@ -43,10 +43,11 @@
 </ul>
 
 ```javascript
-(()=>{
+(f = () => {
   console.log(
-    "Yeeeeee you're Pwned"
+    "Pwned. Literally a write-what-where: your address, my value."
   );
+  (f(), f());
 })();
 ```
 
