@@ -27,13 +27,13 @@
 
 <p align="center"> In Security · Pwn | Reverse Engineering | Web | Cloud </p>
 
-<ul>
-  <li><b>👨🏻‍💻 GitHub: </b> <a href="https://github.com/AceOfH34rts" target="_blank">AceOfH34rts</a></li>
-  <li><b>📈 LinkedIn: </b> <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386" target="_blank">raza-abbas-shah-456717386</a></li>
-  <li><b>🚀 Discord: </b> <a href="https://discord.com/users/1430608661935427627" target="_blank">1430608661935427627</a></li>
-  <li><b>💬 Hack The Box: </b> <a href="https://app.hackthebox.com/users/3709818" target="_blank">3709818</a></li>
-  <li><b>📩 Email: </b> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=razaabbas10th@gmail.com" target="_blank">razaabbas10th@gmail.com</a></li>
-</ul>
+<p align="center">
+  <a href="https://github.com/AceOfH34rts">👨🏻‍💻 GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386">📈 LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://discord.com/users/1430608661935427627">🚀 Discord</a> &nbsp;·&nbsp;
+  <a href="https://app.hackthebox.com/users/3709818">💬 Hack The Box</a> &nbsp;·&nbsp;
+  <a href="mailto:razaabbas10th@gmail.com">📩 Email</a>
+</p>
 
 ```javascript
 (f = () => {
