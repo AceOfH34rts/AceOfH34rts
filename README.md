@@ -37,7 +37,7 @@
 
 ```javascript
 (f = () => {
-  console.log("whOops you're pwned. we are legion. expect us.");
+  console.log("whOops you're pwned.');
   (f(), f());
 })();
 ```
