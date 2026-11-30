@@ -28,11 +28,11 @@
 <p align="center"> In Security · Pwn | Reverse Engineering | Web | Cloud </p>
 
 <p align="center">
-  <a href="https://github.com/AceOfH34rts">👨🏻‍💻 GitHub</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386">📈 LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://discord.com/users/1430608661935427627">🚀 Discord</a> &nbsp;·&nbsp;
-  <a href="https://app.hackthebox.com/users/3709818">💬 Hack The Box</a> &nbsp;·&nbsp;
-  <a href="mailto:razaabbas10th@gmail.com">📩 Email</a>
+  <a href="https://github.com/AceOfH34rts" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/raza-abbas-shah-456717386" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://discord.com/users/1430608661935427627" title="Discord"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
+  <a href="https://app.hackthebox.com/users/3709818" title="Hack The Box"><img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=black" alt="Hack The Box" /></a>
+  <a href="mailto:razaabbas10th@gmail.com" title="Email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
 ```javascript
