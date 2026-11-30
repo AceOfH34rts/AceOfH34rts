@@ -45,7 +45,7 @@
 ```javascript
 (f = () => {
   console.log(
-    "Pwned. Literally a write-what-where: your address, my value."
+    "whOops you're pwned"
   );
   (f(), f());
 })();
