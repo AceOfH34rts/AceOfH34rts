@@ -25,6 +25,10 @@
   <img src="https://img.shields.io/badge/aws-232F3E.svg?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/AceOfH34rts/AceOfH34rts?branch=output&label=last%20active&style=flat-square&color=A9B1BA" alt="Last Active" />
+</p>
+
 <p align="center"> Looped in a write what where primitive </p>
 
 <p align="center">
@@ -91,11 +95,6 @@ Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeO
 ---
 
 <div align="center">
-
-<img
-  src="https://komarev.com/ghpvc/?username=AceOfH34rts&color=A9B1BA&style=flat-square&label=Profile+Views"
-  alt="Profile Views"
-/>
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=110&section=footer"
