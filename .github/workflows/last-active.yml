@@ -1,0 +1,67 @@
+name: Last active badge
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: last-active-badge
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compute last contribution day
+        id: calc
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          from=$(date -u -d '365 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          to=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          query="query { user(login:\"${OWNER}\") { contributionsCollection(from:\"${from}\", to:\"${to}\") { contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }"
+          last=$(gh api graphql -f query="$query" --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[] | select(.contributionCount > 0)] | sort_by(.date) | last | .date // empty')
+          today=$(TZ=Asia/Karachi date +%F)
+          yesterday=$(TZ=Asia/Karachi date -d 'yesterday' +%F)
+          if [ -z "$last" ]; then
+            message="no recent activity"
+          elif [ "$last" = "$today" ]; then
+            message="today"
+          elif [ "$last" = "$yesterday" ]; then
+            message="yesterday"
+          else
+            days=$(( ( $(date -u -d "$today" +%s) - $(date -u -d "$last" +%s) ) / 86400 ))
+            message="${days} days ago"
+          fi
+          echo "last=${last} today=${today} message=${message}"
+          echo "message=${message}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish badge JSON to badge branch
+        env:
+          MESSAGE: ${{ steps.calc.outputs.message }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d)
+          cd "$work"
+          git init -q -b badge
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth=1 origin badge; then
+            git checkout -q -B badge FETCH_HEAD
+          fi
+          printf '{"schemaVersion":1,"label":"last active","message":"%s","color":"A9B1BA"}\n' "$MESSAGE" > last-active.json
+          git add last-active.json
+          if git diff --cached --quiet; then
+            echo "badge unchanged"
+            exit 0
+          fi
+          git commit -q -m "Update last active badge"
+          git push -q origin badge

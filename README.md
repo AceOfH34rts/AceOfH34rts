@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/AceOfH34rts/AceOfH34rts?branch=output&label=last%20active&style=flat-square&color=A9B1BA" alt="Last Active" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAceOfH34rts%2FAceOfH34rts%2Fbadge%2Flast-active.json&cacheSeconds=300" alt="Last Active" />
 </p>
 
 <p align="center"> Looped in a write what where primitive </p>
