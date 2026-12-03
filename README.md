@@ -60,9 +60,14 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 
 | Project | Stack | Summary |
 | :--- | :---: | :--- |
-| **[Pwns](https://github.com/AceOfH34rts/Pwns)** | `C++` | Three local binary-exploitation labs: stack overflow, heap use-after-free, and format-string write |
+| **[RestInProcesses](https://github.com/AceOfH34rts/RestInProcesses)** | `C++` | `r!pCORD` — Windows x64 thread hijacking: RW→RX payload, private stack, context capture, RIP/RSP redirect, resume, restore |
+| **[Pwns](https://github.com/AceOfH34rts/Pwns)** | `C++` | Three isolated Windows x64 exploitation labs: stack overflow with info leak + IAT ROP, heap use-after-free, format-string write |
+| **[elfscout](https://github.com/AceOfH34rts/elfscout)** | `Python` | Zero-dependency ELF32/64 hardening auditor, Intel CET `endbr64` verifier, OASIS SARIF 2.1.0 CI policy engine |
+| **[heaplens](https://github.com/AceOfH34rts/heaplens)** | `C` | Userland `ptmalloc2`-style allocator: 64 `tcache` bins, Safe-Linking, double-free detection, heap-state JSON export |
+| **[utrace](https://github.com/AceOfH34rts/utrace)** | `C` | Standalone x86-64 `ptrace` crash analyzer: register→VMA resolver, De Bruijn offset solver, syscall profiler |
+| **[ZIPofDEATH](https://github.com/AceOfH34rts/ZIPofDEATH)** | `C++` | Coursework artifact kept for reference — its own README says do not compile or run |
 
-Pwns folders: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeOverFlow) · [LeftOvers](https://github.com/AceOfH34rts/Pwns/tree/main/LeftOvers) · [StringsGoDeep](https://github.com/AceOfH34rts/Pwns/tree/main/StringsGoDeep)
+Pwns labs: [SomeOverFlow](https://github.com/AceOfH34rts/Pwns/tree/main/SomeOverFlow) (stack overflow · info leak · stack pivot · IAT ROP) · [LeftOvers](https://github.com/AceOfH34rts/Pwns/tree/main/LeftOvers) (heap use-after-free) · [StringsGoDeep](https://github.com/AceOfH34rts/Pwns/tree/main/StringsGoDeep) (format-string write)
 
 ---
 
