@@ -60,7 +60,7 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 
 | Project | Stack | Summary |
 | :--- | :---: | :--- |
-| **[RestInProcesses](https://github.com/AceOfH34rts/RestInProcesses)** | `C++` | `r!pCORD` — Windows x64 thread hijacking: RW→RX payload, private stack, context capture, RIP/RSP redirect, resume, restore |
+| **[RestInProcesses](https://github.com/AceOfH34rts/RestInProcesses)** | `C++` | `r!pCORD` — Windows x64 Manipulation |
 | **[Pwns](https://github.com/AceOfH34rts/Pwns)** | `C++` | Three isolated Windows x64 exploitation labs: stack overflow with info leak + IAT ROP, heap use-after-free, format-string write |
 | **[elfscout](https://github.com/AceOfH34rts/elfscout)** | `Python` | Zero-dependency ELF32/64 hardening auditor, Intel CET `endbr64` verifier, OASIS SARIF 2.1.0 CI policy engine |
 | **[heaplens](https://github.com/AceOfH34rts/heaplens)** | `C` | Userland `ptmalloc2`-style allocator: 64 `tcache` bins, Safe-Linking, double-free detection, heap-state JSON export |
