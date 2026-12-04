@@ -67,7 +67,7 @@ My primary interests include **Binary Exploitation (Pwn), Reverse Engineering, W
 | **[utrace](https://github.com/TheLastRE2/utrace)** | `C` | Standalone x86-64 `ptrace` crash analyzer: register→VMA resolver, De Bruijn offset solver, syscall profiler |
 | **[ZIPofDEATH](https://github.com/TheLastRE2/ZIPofDEATH)** | `C++` | BombShell |
 
-Pwns labs: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) (stack overflow · info leak · stack pivot · IAT ROP) · [LeftOvers](https://github.com/TheLastRE2/Pwns/tree/main/LeftOvers) (heap use-after-free) · [StringsGoDeep](https://github.com/TheLastRE2/Pwns/tree/main/StringsGoDeep) (format-string write)
+Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) (stack overflow · info leak · stack pivot · IAT ROP) · [LeftOvers](https://github.com/TheLastRE2/Pwns/tree/main/LeftOvers) (heap use-after-free) · [StringsGoDeep](https://github.com/TheLastRE2/Pwns/tree/main/StringsGoDeep) (format-string write)
 
 ---
 
