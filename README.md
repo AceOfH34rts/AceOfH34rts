@@ -1,12 +1,10 @@
-<div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=190&section=header&text=Raza%20Abbas%20Shah&fontSize=42&fontColor=F3F4F6&fontAlignY=36&desc=%24whoami%20%3A%20!root&descSize=18&descAlignY=60"
-  width="100%"
-  alt="Raza Abbas Shah — $whoami : !root"
-/>
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Images/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="Images/header-light.svg" />
+    <img alt="TheLastRE2 (!root) — Binary Exploitation, Reverse Engineering &amp; Offensive Security" src="Images/header-dark.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
@@ -90,9 +88,9 @@ Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheLastRE2/TheLastRE2/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheLastRE2/TheLastRE2/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/TheLastRE2/TheLastRE2/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="Images/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="Images/github-snake.svg" />
+  <img alt="github-snake" src="Images/github-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
