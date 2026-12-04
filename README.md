@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="TheLastRE2 (!root) — Cybersecurity @ AirUni NCSA" src="Images/banner.svg" width="100%" />
+  <img alt="TheLastRE2 (!root) — Cybersecurity @ AirUni NCSA" src="Images/moon-banner.svg" width="100%" />
 </p>
 
 ---
