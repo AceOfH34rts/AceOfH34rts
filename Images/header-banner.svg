@@ -284,7 +284,7 @@
     </g>
 
     <!-- Line 2+: r4za@root > JS snippet + blinking cursor -->
-    <text x="18" y="78" font-size="12.5" xml:space="preserve"><tspan fill="#38bdf8" font-weight="700">r4za@root</tspan><tspan fill="#34d399" font-weight="700"> &gt; </tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#facc15">f</tspan><tspan fill="#94a3b8"> = () =&gt; {</tspan></text>
+    <text x="18" y="78" font-size="12.5" xml:space="preserve"><tspan fill="#34d399" font-weight="700">r4za@root</tspan><tspan fill="#34d399" font-weight="700"> &gt; </tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#facc15">f</tspan><tspan fill="#94a3b8"> = () =&gt; {</tspan></text>
     <text x="18" y="97" font-size="12.5" xml:space="preserve"><tspan fill="#e2e8f0">  console.</tspan><tspan fill="#38bdf8">log</tspan><tspan fill="#94a3b8">(</tspan><tspan fill="#f43f5e" font-weight="700">&quot;whOops you&apos;re pwned.&quot;</tspan><tspan fill="#94a3b8">);</tspan></text>
     <text x="18" y="116" font-size="12.5" xml:space="preserve"><tspan fill="#94a3b8">  (</tspan><tspan fill="#facc15">f</tspan><tspan fill="#94a3b8">(), </tspan><tspan fill="#facc15">f</tspan><tspan fill="#94a3b8">());</tspan></text>
     <text x="18" y="135" font-size="12.5" xml:space="preserve"><tspan fill="#94a3b8">})();</tspan></text>
