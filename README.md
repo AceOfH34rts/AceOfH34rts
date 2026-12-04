@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Images/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="Images/header-light.svg" />
-    <img alt="TheLastRE2 (!root) — Binary Exploitation, Reverse Engineering &amp; Offensive Security" src="Images/header-dark.svg" width="100%" />
-  </picture>
+  <img alt="TheLastRE2 (!root) — Cybersecurity @ AirUni NCSA" src="Images/header.svg" width="100%" />
 </p>
 
 ---
@@ -27,7 +23,7 @@
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheLastRE2%2FTheLastRE2%2Fbadge%2Flast-active.json&cacheSeconds=300" alt="Last Active" />
 </p>
 
-<p align="center"> 0xF </p>
+<p align="center"><code>Looped in a write-what-where primitive</code></p>
 
 <p align="center">
   <a href="https://github.com/TheLastRE2" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
@@ -39,7 +35,7 @@
 
 ```javascript
 (f = () => {
-  console.log("whOops you're pwned.');
+  console.log("whOops you're pwned.");
   (f(), f());
 })();
 ```
@@ -97,12 +93,6 @@ Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) 
 
 ---
 
-<div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:111827,100:1f2937&height=110&section=footer"
-  width="100%"
-  alt="Footer Banner"
-/>
-
-</div>
+<p align="center">
+  <img alt="EOF :: TheLastRE2" src="Images/footer.svg" width="100%" />
+</p>
