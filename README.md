@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTheLastRE2%2FTheLastRE2%2Fbadge%2Flast-active.json&cacheSeconds=300" alt="Last Active" />
 </p>
 
-<p align="center"> Looped in a write what where primitive </p>
+<p align="center"> 0xF </p>
 
 <p align="center">
   <a href="https://github.com/TheLastRE2" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
