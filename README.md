@@ -90,9 +90,3 @@ Pwns: [SomeOverFlow](https://github.com/TheLastRE2/Pwns/tree/main/SomeOverFlow) 
 </picture>
 
 </div>
-
----
-
-<p align="center">
-  <img alt="EOF :: TheLastRE2" src="Images/footer.svg" width="100%" />
-</p>
